@@ -1,0 +1,4 @@
+Id,FirstName,LastName,Email,Department
+101,John,Smith,john@example.com,IT
+102,Sarah,Brown,sarah@example.com,Finance
+103,David,Jones,david@example.com,HR
